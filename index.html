@@ -3,9 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zenit Florería | Software POS y Gestión Ejecutiva para Florerías</title>
-    <meta name="description" content="Sistema POS de 16 módulos creado por floristas para floristas en Latinoamérica. Controla ventas, recetas, lotes, fechas especiales, repartidores, caja, bancos y ganancia real.">
+    <title>Zenit Florería | Software POS de 16 Módulos para Florerías</title>
+    <meta name="description" content="Sistema POS creado por floristas para floristas en Latinoamérica. Controla ventas, recetas, lotes, fechas especiales, repartidores, caja y ganancia real. 50 licencias vitalicias gratis para fundadores.">
+    <link rel="canonical" href="https://zenitfloreria.github.io/">
     <link rel="icon" type="image/png" href="https://github.com/zenitfloreria.png">
+
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://zenitfloreria.github.io/">
+    <meta property="og:title" content="Zenit Florería | Software POS hecho por floristas, para floristas">
+    <meta property="og:description" content="16 módulos completos para tu florería en Windows: ventas, recetas, lotes, fechas especiales y ganancia real. ¡50 licencias vitalicias GRATIS para fundadores!">
+    <meta property="og:image" content="https://zenitfloreria.github.io/florista-zenit.jpg">
+    <meta property="og:locale" content="es_LA">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Zenit Florería | Software POS para Florerías">
+    <meta name="twitter:description" content="Controla tu florería tallo por tallo. Descarga oficial en Microsoft Store y reclama una de las 50 licencias vitalicias gratis.">
+    <meta name="twitter:image" content="https://zenitfloreria.github.io/florista-zenit.jpg">
+
+    <!-- Datos Estructurados para Google (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Zenit Florería POS",
+      "operatingSystem": "Windows 10, Windows 11",
+      "applicationCategory": "BusinessApplication",
+      "description": "Sistema de Punto de Venta y gestión administrativa de 16 módulos especializado en florerías de Latinoamérica.",
+      "url": "https://zenitfloreria.github.io/",
+      "downloadUrl": "https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES",
+      "image": "https://zenitfloreria.github.io/dashboard-zenit.jpg",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Prueba gratuita de 30 días y Programa Fundadores con 50 licencias vitalicias gratis."
+      }
+    }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,9 +57,9 @@
             --emerald: #10b981;
             --emerald-hover: #059669;
             --text-main: #f8fafc;
-            --text-muted: #94a3b8;
-            --border: rgba(212, 175, 55, 0.24);
-            --border-subtle: rgba(148, 163, 184, 0.14);
+            --text-muted: #b0bfd4;
+            --border: rgba(212, 175, 55, 0.28);
+            --border-subtle: rgba(148, 163, 184, 0.18);
         }
 
         * {
@@ -43,6 +80,31 @@
             overflow-x: hidden;
         }
 
+        /* Accesibilidad: foco visible al navegar con teclado (Tab) */
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid var(--gold-light);
+            outline-offset: 3px;
+            border-radius: 8px;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -100px;
+            left: 16px;
+            background: var(--gold-light);
+            color: #070d19;
+            padding: 0.65rem 1rem;
+            font-weight: 800;
+            border-radius: 8px;
+            z-index: 1000;
+            text-decoration: none;
+        }
+
+        .skip-link:focus {
+            top: 16px;
+        }
+
         /* Header flotante */
         header {
             position: absolute;
@@ -50,7 +112,7 @@
             left: 0;
             width: 100%;
             z-index: 100;
-            background: linear-gradient(to bottom, rgba(7, 13, 25, 0.85) 0%, rgba(7, 13, 25, 0) 100%);
+            background: linear-gradient(to bottom, rgba(7, 13, 25, 0.88) 0%, rgba(7, 13, 25, 0) 100%);
             padding: 1.2rem 5%;
             display: flex;
             justify-content: space-between;
@@ -92,20 +154,20 @@
 
         .brand-sub {
             font-size: 0.72rem;
-            color: #d1d5db;
+            color: #e2e8f0;
             text-transform: uppercase;
             letter-spacing: 1px;
         }
 
         nav {
             display: flex;
-            gap: 1.5rem;
+            gap: 1.4rem;
             align-items: center;
         }
 
         nav a.nav-link {
             color: var(--text-main);
-            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.85);
             text-decoration: none;
             font-size: 0.92rem;
             font-weight: 700;
@@ -121,14 +183,14 @@
             align-items: center;
             justify-content: center;
             gap: 8px;
-            padding: 0.72rem 1.3rem;
+            padding: 0.76rem 1.35rem;
             border-radius: 10px;
             font-weight: 800;
             text-decoration: none;
             transition: all 0.22s ease;
             cursor: pointer;
             border: none;
-            font-size: 0.88rem;
+            font-size: 0.9rem;
         }
 
         .btn-gold {
@@ -154,7 +216,7 @@
         }
 
         .btn-outline {
-            background: rgba(7, 13, 25, 0.6);
+            background: rgba(7, 13, 25, 0.68);
             backdrop-filter: blur(8px);
             color: var(--text-main);
             border: 1.5px solid var(--gold);
@@ -191,16 +253,16 @@
             height: 100%;
             background: linear-gradient(
                 90deg,
-                rgba(7, 13, 25, 0.85) 0%,
-                rgba(7, 13, 25, 0.45) 34%,
-                rgba(7, 13, 25, 0.05) 66%,
+                rgba(7, 13, 25, 0.88) 0%,
+                rgba(7, 13, 25, 0.48) 36%,
+                rgba(7, 13, 25, 0.05) 68%,
                 rgba(7, 13, 25, 0) 100%
             ),
             linear-gradient(
                 to top,
-                rgba(7, 13, 25, 0.92) 0%,
-                rgba(7, 13, 25, 0.35) 30%,
-                rgba(7, 13, 25, 0) 55%
+                rgba(7, 13, 25, 0.94) 0%,
+                rgba(7, 13, 25, 0.38) 32%,
+                rgba(7, 13, 25, 0) 58%
             );
             z-index: 1;
         }
@@ -208,18 +270,18 @@
         .hero-content {
             position: relative;
             z-index: 2;
-            max-width: 390px;
+            max-width: 410px;
         }
 
         .badge-gold {
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            background: rgba(7, 13, 25, 0.72);
+            background: rgba(7, 13, 25, 0.78);
             backdrop-filter: blur(8px);
             color: var(--gold-light);
             border: 1.5px solid var(--gold);
-            padding: 0.35rem 0.9rem;
+            padding: 0.38rem 0.95rem;
             border-radius: 50px;
             font-size: 0.78rem;
             font-weight: 700;
@@ -227,7 +289,7 @@
         }
 
         .hero-cover h1 {
-            font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+            font-size: clamp(1.75rem, 2.8vw, 2.45rem);
             font-weight: 800;
             line-height: 1.15;
             letter-spacing: -0.6px;
@@ -244,9 +306,9 @@
 
         .hero-cover p {
             color: #e2e8f0;
-            font-size: 0.94rem;
+            font-size: 0.95rem;
             font-weight: 500;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1.4rem;
             text-shadow: 0 2px 6px rgba(0,0,0,0.9);
         }
 
@@ -257,10 +319,25 @@
             justify-content: flex-start;
         }
 
+        /* Cintillo Promoción 50 Fundadores */
+        .promo-bar {
+            background: linear-gradient(90deg, #b89122, var(--gold-light), #b89122);
+            color: #070d19;
+            text-align: center;
+            padding: 0.85rem 5%;
+            font-size: 0.94rem;
+            font-weight: 800;
+        }
+
+        .promo-bar a {
+            color: #070d19;
+            text-decoration: underline;
+            margin-left: 8px;
+        }
+
         /* Barra de Cifras Clave */
         .trust-strip {
             background: var(--bg-surface);
-            border-top: 1px solid var(--border-subtle);
             border-bottom: 1px solid var(--border-subtle);
             padding: 1.8rem 5%;
         }
@@ -276,13 +353,13 @@
 
         .trust-item strong {
             display: block;
-            font-size: 1.5rem;
+            font-size: 1.45rem;
             font-weight: 800;
             color: var(--gold-light);
         }
 
         .trust-item span {
-            font-size: 0.84rem;
+            font-size: 0.85rem;
             color: var(--text-muted);
         }
 
@@ -314,7 +391,7 @@
             margin: 0 auto;
         }
 
-        /* Video Showcase */
+        /* Video Showcase con Fachada Ligera (Rendimiento) */
         .video-showcase {
             background: var(--bg-surface);
             border: 1px solid var(--border);
@@ -374,6 +451,56 @@
             border: 0;
         }
 
+        .yt-facade {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+            padding: 0;
+            cursor: pointer;
+            background: #040812;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .yt-facade img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.82;
+            transition: transform 0.35s ease, opacity 0.25s ease;
+        }
+
+        .yt-facade:hover img {
+            transform: scale(1.03);
+            opacity: 0.95;
+        }
+
+        .yt-play-btn {
+            position: relative;
+            z-index: 2;
+            width: 82px;
+            height: 58px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            color: #070d19;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.65);
+            transition: transform 0.2s ease;
+        }
+
+        .yt-facade:hover .yt-play-btn {
+            transform: scale(1.08);
+        }
+
         /* Captura Real del Dashboard */
         .dashboard-frame {
             background: var(--bg-surface);
@@ -406,7 +533,7 @@
             color: var(--gold-light);
         }
 
-        /* Módulos (Pills de los 16 módulos + Tarjetas) */
+        /* Módulos */
         .modules-pills {
             display: flex;
             flex-wrap: wrap;
@@ -479,7 +606,7 @@
             font-size: 0.93rem;
         }
 
-        /* Sección de Experiencia del Taller */
+        /* Experiencia del Taller */
         .experience-banner {
             background: linear-gradient(135deg, var(--bg-surface), var(--bg-navy));
             border: 1px solid var(--border);
@@ -557,12 +684,54 @@
             font-size: 0.9rem;
         }
 
+        /* Testimonios */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .testimonial-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 1.8rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .stars {
+            color: var(--gold-light);
+            font-size: 1rem;
+            letter-spacing: 2px;
+            margin-bottom: 0.9rem;
+        }
+
+        .testimonial-quote {
+            color: var(--text-main);
+            font-size: 0.94rem;
+            font-style: italic;
+            margin-bottom: 1.4rem;
+        }
+
+        .testimonial-author strong {
+            display: block;
+            color: var(--gold-light);
+            font-size: 0.95rem;
+        }
+
+        .testimonial-author span {
+            color: var(--text-muted);
+            font-size: 0.82rem;
+        }
+
         /* Planes */
         .pricing-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
             gap: 2rem;
-            max-width: 880px;
+            max-width: 900px;
             margin: 0 auto;
         }
 
@@ -579,8 +748,8 @@
 
         .price-card.featured {
             border: 2px solid var(--gold);
-            background: linear-gradient(180deg, rgba(212, 175, 55, 0.06) 0%, var(--bg-surface) 100%);
-            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.12);
+            background: linear-gradient(180deg, rgba(212, 175, 55, 0.08) 0%, var(--bg-surface) 100%);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.16);
         }
 
         .popular-tag {
@@ -591,15 +760,15 @@
             color: #070d19;
             font-size: 0.74rem;
             font-weight: 800;
-            padding: 0.28rem 0.85rem;
+            padding: 0.3rem 0.9rem;
             border-radius: 20px;
             text-transform: uppercase;
             letter-spacing: 0.5px;
         }
 
         .price-title {
-            font-size: 1.3rem;
-            font-weight: 700;
+            font-size: 1.32rem;
+            font-weight: 800;
             margin-bottom: 0.4rem;
         }
 
@@ -636,12 +805,18 @@
             font-weight: 800;
         }
 
+        .card-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.7rem;
+        }
+
         /* Preguntas Frecuentes */
         .faq-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 1.4rem;
-            max-width: 1040px;
+            max-width: 1080px;
             margin: 0 auto;
         }
 
@@ -652,7 +827,7 @@
             padding: 1.5rem;
         }
 
-        .faq-item h4 {
+        .faq-item h3 {
             font-size: 1.02rem;
             color: var(--text-main);
             margin-bottom: 0.5rem;
@@ -681,8 +856,15 @@
 
         .cta-banner p {
             color: var(--text-muted);
-            max-width: 600px;
+            max-width: 640px;
             margin: 0 auto 1.8rem;
+        }
+
+        .cta-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
         }
 
         /* Footer */
@@ -703,16 +885,16 @@
             position: fixed;
             bottom: 22px;
             right: 22px;
-            background-color: #25d366;
-            color: #ffffff;
-            padding: 0.85rem 1.3rem;
+            background-color: #1eb958;
+            color: #041d0e;
+            padding: 0.85rem 1.35rem;
             border-radius: 50px;
-            font-weight: 700;
+            font-weight: 800;
             text-decoration: none;
             display: flex;
             align-items: center;
             gap: 9px;
-            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.35);
+            box-shadow: 0 8px 25px rgba(30, 185, 88, 0.35);
             z-index: 999;
             transition: transform 0.2s;
         }
@@ -732,7 +914,7 @@
                 background: linear-gradient(
                     to top,
                     rgba(7, 13, 25, 0.95) 0%,
-                    rgba(7, 13, 25, 0.7) 55%,
+                    rgba(7, 13, 25, 0.72) 55%,
                     rgba(7, 13, 25, 0.45) 100%
                 );
             }
@@ -741,298 +923,369 @@
 </head>
 <body>
 
+    <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
     <header>
-        <a href="#" class="brand">
-            <img src="https://github.com/zenitfloreria.png" alt="Logo Zenit Florería" class="brand-logo">
+        <a href="#" class="brand" aria-label="Zenit Florería Inicio">
+            <img src="https://github.com/zenitfloreria.png" alt="Logo oficial Zenit Florería" class="brand-logo">
             <div class="brand-text">
                 <span class="brand-name">Zenit <span>Florería</span></span>
                 <span class="brand-sub">Para floristas reales</span>
             </div>
         </a>
-        <nav>
+        <nav aria-label="Navegación principal">
             <a href="#video-demo" class="nav-link">Video Demo</a>
             <a href="#tablero" class="nav-link">Panel</a>
             <a href="#modulos" class="nav-link">16 Módulos</a>
-            <a href="#seguridad" class="nav-link">Tecnología</a>
-            <a href="#planes" class="nav-link">Licencias</a>
-            <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20quiero%20informaci%C3%B3n%20sobre%20el%20sistema%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-gold">WhatsApp Directo</a>
+            <a href="#testimonios" class="nav-link">Opiniones</a>
+            <a href="#planes" class="nav-link">50 Licencias Gratis</a>
+            <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-gold" aria-label="Descargar Zenit Florería en Microsoft Store">Microsoft Store</a>
         </nav>
     </header>
 
-    <!-- Portada 100% ancho -->
-    <section class="hero-cover">
-        <div class="hero-content">
-            <div class="badge-gold">🌿 Hecho por floristas, para floristas</div>
-            <h1>Control total de tu florería, <span>tallo por tallo</span></h1>
-            <p>16 módulos completos para controlar ventas, recetas, lotes, fechas especiales, caja y ganancia neta real desde tu mostrador.</p>
-            
-            <div class="hero-buttons">
-                <a href="#planes" class="btn btn-gold">⬇ Probar Gratis 30 Días</a>
-                <a href="#video-demo" class="btn btn-outline">▶ Ver Video Demo</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Barra de Cifras Clave -->
-    <div class="trust-strip">
-        <div class="trust-grid">
-            <div class="trust-item">
-                <strong>16 Módulos</strong>
-                <span>Gestión integral de punta a punta</span>
-            </div>
-            <div class="trust-item">
-                <strong>1 PC o En Red</strong>
-                <span>Crece contigo a varias cajas</span>
-            </div>
-            <div class="trust-item">
-                <strong>5 Roles</strong>
-                <span>Permisos y asistencia de personal</span>
-            </div>
-            <div class="trust-item">
-                <strong>100% LATAM</strong>
-                <span>IVA, IGV, ITBMS configurables</span>
-            </div>
-            <div class="trust-item">
-                <strong>Cifrado + Nube</strong>
-                <span>Respaldo seguro ante cortes de luz</span>
-            </div>
-        </div>
-    </div>
-
-    <!-- Video Demostrativo -->
-    <section id="video-demo">
-        <div class="section-header">
-            <h2>Mira el sistema en <span>acción</span></h2>
-            <p>Un recorrido rápido por la interfaz, ventas rápidas, recetas de arreglos y control diario.</p>
-        </div>
-
-        <div class="video-showcase">
-            <div class="video-bar">
-                <div class="dots"><span></span><span></span><span></span></div>
-                <div class="video-title">▶ Demostración Oficial — Zenit POS Florería</div>
-                <a href="https://youtu.be/ozgLlPrDQq8" target="_blank" style="font-size: 0.82rem; color: var(--text-muted); text-decoration: none;">Abrir en YouTube ↗</a>
-            </div>
-            <div class="video-container">
-                <iframe 
-                    src="https://www.youtube.com/embed/ozgLlPrDQq8?rel=0" 
-                    title="Zenit POS Florería | El Mejor Sistema de Inventario, Recetas y Ventas para Florerías" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    allowfullscreen>
-                </iframe>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experiencia en Taller -->
-    <section id="taller">
-        <div class="experience-banner">
-            <div class="exp-grid">
-                <div class="exp-text">
-                    <h3>Creado para el ritmo de <span>tu taller</span></h3>
-                    <p>No es un programa genérico adaptado a la fuerza. Zenit POS nació en el día a día de una florería real para resolver exactamente los dolores de cabeza del negocio floral.</p>
+    <main id="contenido-principal">
+        <!-- Portada 100% ancho -->
+        <section class="hero-cover" aria-label="Presentación Zenit Florería">
+            <div class="hero-content">
+                <div class="badge-gold">🎁 50 Licencias Vitalicias GRATIS — Fundadores</div>
+                <h1>Control total de tu florería, <span>tallo por tallo</span></h1>
+                <p>16 módulos completos para controlar ventas, recetas, lotes, fechas especiales, caja y ganancia neta real desde tu mostrador.</p>
+                
+                <div class="hero-buttons">
+                    <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-gold">⬇ Descargar en Microsoft Store</a>
+                    <a href="#video-demo" class="btn btn-outline">▶ Ver Video Demo</a>
                 </div>
-                <ul class="exp-bullets">
-                    <li><span>✓</span> <div><strong>Conversión de presentaciones y lotes:</strong> Compra por rollo, paquete o bonche y descuenta automáticamente por tallo o unidad al armar cada arreglo.</div></li>
-                    <li><span>✓</span> <div><strong>Pedidos con repartidor y cotizaciones:</strong> Organiza entregas a domicilio, controla adelantos y convierte cotizaciones en ventas con un clic.</div></li>
-                    <li><span>✓</span> <div><strong>Listo para temporadas pico:</strong> Módulo exclusivo de <strong>Fechas Especiales</strong> para dominar San Valentín, Día de la Madre y campañas fuertes sin caos.</div></li>
-                </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Panel Real del Sistema -->
-    <section id="tablero">
-        <div class="section-header">
-            <h2>Control financiero claro en <span>tiempo real</span></h2>
-            <p>Así luce el Dashboard principal de Zenit POS: ventas del día, ganancia real del mes, alertas de frescura y evolución semanal en una sola vista.</p>
+        <!-- Cintillo Promocional -->
+        <div class="promo-bar" role="region" aria-label="Promoción de lanzamiento">
+            🎉 Lanzamiento Oficial: Regalaremos la <strong>Licencia Vitalicia (de por vida)</strong> a las <strong>50 primeras florerías</strong> que instalen Zenit POS.
+            <a href="#planes">Reclamar mi cupo →</a>
         </div>
 
-        <div class="dashboard-frame">
-            <img src="dashboard-zenit.jpg" alt="Panel principal de Zenit POS Florería con ventas, ganancia real, alertas de vencimiento y gráficos">
-        </div>
-
-        <div class="dashboard-caption">
-            <span><strong>✓</strong> Ventas por canal y sucursal</span>
-            <span><strong>✓</strong> Alertas automáticas de lotes por vencer</span>
-            <span><strong>✓</strong> Ganancia neta descontando costos y gastos</span>
-        </div>
-    </section>
-
-    <!-- 16 Módulos Completos -->
-    <section id="modulos">
-        <div class="section-header">
-            <h2><span>16 módulos</span> completos, listos para usar hoy</h2>
-            <p>Todo lo que necesitas para administrar tu florería de punta a punta en un solo lugar, sin pagar módulos aparte.</p>
-        </div>
-
-        <div class="modules-pills">
-            <span class="mod-pill">📊 Dashboard</span>
-            <span class="mod-pill">💰 Nueva Venta</span>
-            <span class="mod-pill">🔄 Devoluciones</span>
-            <span class="mod-pill">📦 Artículos y Lotes</span>
-            <span class="mod-pill">💐 Arreglos y Bouquets</span>
-            <span class="mod-pill">👥 Clientes y Puntos</span>
-            <span class="mod-pill">🏢 Proveedores</span>
-            <span class="mod-pill">🛒 Compras</span>
-            <span class="mod-pill">💵 Caja y Arqueo</span>
-            <span class="mod-pill">🏦 Bancos y Préstamos</span>
-            <span class="mod-pill">📋 Cobranzas</span>
-            <span class="mod-pill">💸 Gastos</span>
-            <span class="mod-pill">📅 Fechas Especiales</span>
-            <span class="mod-pill">📈 Reportes</span>
-            <span class="mod-pill">👨‍💼 Empleados</span>
-            <span class="mod-pill">⚙️ Configuración</span>
-        </div>
-
-        <div class="grid-3">
-            <div class="card">
-                <div class="card-icon">💐</div>
-                <h3>POS, Recetas y Tickets Directos</h3>
-                <p>Vende flores sueltas o arreglos con receta descontando cada insumo al instante. Imprime recibos y tickets directos con tu logotipo, además de etiquetas y catálogos en PDF.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">📅</div>
-                <h3>Fechas Especiales y Repartidores</h3>
-                <p>Planifica campañas como San Valentín y Día de la Madre, gestiona pedidos programados con repartidor, cotizaciones y devoluciones sin perder el control.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">⭐</div>
-                <h3>Fidelización de Clientes</h3>
-                <p>Haz que tus clientes regresen siempre con un sistema integrado de acumulación de puntos, premios e historial completo de compras y créditos.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">🥀</div>
-                <h3>Lotes, Frescura y Merma</h3>
-                <p>Controla vencimientos por lote, recibe alertas tempranas para rotar la flor antes de perder dinero y registra daños sin descuadrar tu caja.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">🏦</div>
-                <h3>Caja, Bancos, Préstamos y Cobranzas</h3>
-                <p>Arqueo de caja guiado, control de transferencias bancarias, registro de préstamos (propios y a terceros), gastos operativos y cartera de cobranzas.</p>
-            </div>
-
-            <div class="card">
-                <div class="card-icon">👨‍💼</div>
-                <h3>Empleados, Asistencia y 5 Roles</h3>
-                <p>Asigna permisos exactos por rol (Administrador, Cajero, Vendedor, Bodeguero y Contador) y lleva el control de asistencia de tu equipo.</p>
+        <!-- Barra de Cifras Clave -->
+        <div class="trust-strip">
+            <div class="trust-grid">
+                <div class="trust-item">
+                    <strong>16 Módulos</strong>
+                    <span>Gestión integral de punta a punta</span>
+                </div>
+                <div class="trust-item">
+                    <strong>1 PC o En Red</strong>
+                    <span>Crece contigo a varias cajas</span>
+                </div>
+                <div class="trust-item">
+                    <strong>5 Roles</strong>
+                    <span>Permisos y asistencia de personal</span>
+                </div>
+                <div class="trust-item">
+                    <strong>100% LATAM</strong>
+                    <span>IVA, IGV, ITBMS configurables</span>
+                </div>
+                <div class="trust-item">
+                    <strong>Cifrado + Nube</strong>
+                    <span>Respaldo seguro ante cortes de luz</span>
+                </div>
             </div>
         </div>
-    </section>
 
-    <!-- Tecnología, Red y Seguridad -->
-    <section id="seguridad">
-        <div class="section-header">
-            <h2>Tecnología sólida que <span>protege tu negocio</span></h2>
-            <p>Diseñado para trabajar sin interrupciones todos los días, desde una laptop pequeña hasta una red de varias computadoras.</p>
-        </div>
+        <!-- Video Demostrativo con Fachada Rápida -->
+        <section id="video-demo">
+            <div class="section-header">
+                <h2>Mira el sistema en <span>acción</span></h2>
+                <p>Un recorrido rápido por la interfaz, ventas rápidas, recetas de arreglos y control diario.</p>
+            </div>
 
-        <div class="tech-grid">
-            <div class="tech-card">
-                <h4>🖥️ 1 PC o Varias en Red</h4>
-                <p>Empieza en una sola computadora sin internet (SQLite) y, cuando crezcas, conecta varias cajas y bodegas en red local (MariaDB) sin perder tus datos.</p>
+            <div class="video-showcase">
+                <div class="video-bar">
+                    <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="video-title">▶ Demostración Oficial — Zenit POS Florería</div>
+                    <a href="https://youtu.be/ozgLlPrDQq8" target="_blank" rel="noopener noreferrer" style="font-size: 0.82rem; color: var(--text-muted); text-decoration: none;">Abrir en YouTube ↗</a>
+                </div>
+                <div class="video-container" id="yt-player-box">
+                    <button type="button" class="yt-facade" id="yt-facade-btn" aria-label="Reproducir video demostrativo oficial de Zenit POS Florería">
+                        <img src="https://i.ytimg.com/vi/ozgLlPrDQq8/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/ozgLlPrDQq8/hqdefault.jpg'" alt="Portada del video demostrativo de Zenit POS Florería" loading="lazy">
+                        <span class="yt-play-btn" aria-hidden="true">▶</span>
+                    </button>
+                </div>
             </div>
-            <div class="tech-card">
-                <h4>🔒 Cifrado Anti-Cortes de Luz</h4>
-                <p>Tu base de datos permanece cifrada en disco con guardado atómico para evitar daños si se va la energía eléctrica a mitad de una venta.</p>
-            </div>
-            <div class="tech-card">
-                <h4>☁️ Respaldo Local y en la Nube</h4>
-                <p>Copias de seguridad automáticas en tu equipo y en la nube (Backblaze B2) para que nunca pierdas tu historial ni tu inventario.</p>
-            </div>
-            <div class="tech-card">
-                <h4>🌎 Multipaís y Cualquier Pantalla</h4>
-                <p>Configura el impuesto de tu país (IVA, IGV, ITBMS) en segundos. Interfaz adaptable con zoom integrado desde laptops de 13" hasta monitores 4K.</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Licencias -->
-    <section id="planes">
-        <div class="section-header">
-            <h2>Comienza hoy con <span>total confianza</span></h2>
-            <p>Instala el sistema en tu computadora Windows, pruébalo durante 30 días completos y elige la modalidad ideal para tu florería.</p>
-        </div>
-
-        <div class="pricing-grid">
-            <div class="price-card">
-                <div>
-                    <div class="price-title">Prueba Gratuita</div>
-                    <div class="price-amount">$0 <span>/ 30 días completos</span></div>
-                    <ul class="price-list">
-                        <li>Acceso completo a los 16 módulos del sistema</li>
-                        <li>Ventas, recetas, lotes, fechas especiales y caja</li>
-                        <li>Descarga oficial vía Microsoft Store</li>
-                        <li>Guía de configuración inicial por WhatsApp</li>
+        <!-- Experiencia en Taller -->
+        <section id="taller">
+            <div class="experience-banner">
+                <div class="exp-grid">
+                    <div class="exp-text">
+                        <h3>Creado para el ritmo de <span>tu taller</span></h3>
+                        <p>No es un programa genérico adaptado a la fuerza. Zenit POS nació en el día a día de una florería real para resolver exactamente los dolores de cabeza del negocio floral.</p>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li><span aria-hidden="true">✓</span> <div><strong>Conversión de presentaciones y lotes:</strong> Compra por rollo, paquete o bonche y descuenta automáticamente por tallo o unidad al armar cada arreglo.</div></li>
+                        <li><span aria-hidden="true">✓</span> <div><strong>Pedidos con repartidor y cotizaciones:</strong> Organiza entregas a domicilio, controla adelantos y convierte cotizaciones en ventas con un clic.</div></li>
+                        <li><span aria-hidden="true">✓</span> <div><strong>Listo para temporadas pico:</strong> Módulo exclusivo de <strong>Fechas Especiales</strong> para dominar San Valentín, Día de la Madre y campañas fuertes sin caos.</div></li>
                     </ul>
                 </div>
-                <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20quiero%20instalar%20la%20prueba%20gratuita%20de%2030%20d%C3%ADas%20de%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-outline" style="width: 100%;">Solicitar Prueba de 30 Días</a>
+            </div>
+        </section>
+
+        <!-- Panel Real del Sistema -->
+        <section id="tablero">
+            <div class="section-header">
+                <h2>Control financiero claro en <span>tiempo real</span></h2>
+                <p>Así luce el Dashboard principal de Zenit POS: ventas del día, ganancia real del mes, alertas de frescura y evolución semanal en una sola vista.</p>
             </div>
 
-            <div class="price-card featured">
-                <span class="popular-tag">Edición Fundadores</span>
-                <div>
-                    <div class="price-title">Licencia Vitalicia</div>
-                    <div class="price-amount">Pago Único <span>/ Sin mensualidades</span></div>
-                    <ul class="price-list">
-                        <li>Licencia permanente de por vida en tu PC</li>
-                        <li>Cero cuotas mensuales ni suscripciones</li>
-                        <li>Actualizaciones y mejoras incluidas</li>
-                        <li>Atención y soporte directo con el creador</li>
-                    </ul>
+            <div class="dashboard-frame">
+                <img src="dashboard-zenit.jpg" alt="Panel principal de Zenit POS Florería con ventas del día, ganancia real, alertas de vencimiento y gráficos semanales" loading="lazy">
+            </div>
+
+            <div class="dashboard-caption">
+                <span><strong>✓</strong> Ventas por canal y sucursal</span>
+                <span><strong>✓</strong> Alertas automáticas de lotes por vencer</span>
+                <span><strong>✓</strong> Ganancia neta descontando costos y gastos</span>
+            </div>
+        </section>
+
+        <!-- 16 Módulos Completos -->
+        <section id="modulos">
+            <div class="section-header">
+                <h2><span>16 módulos</span> completos, listos para usar hoy</h2>
+                <p>Todo lo que necesitas para administrar tu florería de punta a punta en un solo lugar, sin pagar módulos aparte.</p>
+            </div>
+
+            <div class="modules-pills" aria-label="Lista de 16 módulos incluidos">
+                <span class="mod-pill">📊 Dashboard</span>
+                <span class="mod-pill">💰 Nueva Venta</span>
+                <span class="mod-pill">🔄 Devoluciones</span>
+                <span class="mod-pill">📦 Artículos y Lotes</span>
+                <span class="mod-pill">💐 Arreglos y Bouquets</span>
+                <span class="mod-pill">👥 Clientes y Puntos</span>
+                <span class="mod-pill">🏢 Proveedores</span>
+                <span class="mod-pill">🛒 Compras</span>
+                <span class="mod-pill">💵 Caja y Arqueo</span>
+                <span class="mod-pill">🏦 Bancos y Préstamos</span>
+                <span class="mod-pill">📋 Cobranzas</span>
+                <span class="mod-pill">💸 Gastos</span>
+                <span class="mod-pill">📅 Fechas Especiales</span>
+                <span class="mod-pill">📈 Reportes</span>
+                <span class="mod-pill">👨‍💼 Empleados</span>
+                <span class="mod-pill">⚙️ Configuración</span>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">💐</div>
+                    <h3>POS, Recetas y Tickets Directos</h3>
+                    <p>Vende flores sueltas o arreglos con receta descontando cada insumo al instante. Imprime recibos y tickets directos con tu logotipo, además de etiquetas y catálogos en PDF.</p>
                 </div>
-                <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20quiero%20adquirir%20la%20Licencia%20Vitalicia%20de%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-gold" style="width: 100%;">Adquirir Licencia Vitalicia</a>
-            </div>
-        </div>
-    </section>
 
-    <!-- Preguntas Frecuentes -->
-    <section id="faq">
-        <div class="section-header">
-            <h2>Preguntas <span>frecuentes</span></h2>
-            <p>Resolvemos las dudas más comunes antes de instalar Zenit Florería en tu local.</p>
-        </div>
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">📅</div>
+                    <h3>Fechas Especiales y Repartidores</h3>
+                    <p>Planifica campañas como San Valentín y Día de la Madre, gestiona pedidos programados con repartidor, cotizaciones y devoluciones sin perder el control.</p>
+                </div>
 
-        <div class="faq-grid">
-            <div class="faq-item">
-                <h4>¿Necesito internet para poder vender?</h4>
-                <p>No. Zenit trabaja 100% local en tu computadora Windows, así que nunca te quedas sin atender clientes si falla la señal. El internet solo se usa cuando quieres subir tus respaldos a la nube.</p>
-            </div>
-            <div class="faq-item">
-                <h4>¿Sirve si tengo más de una computadora?</h4>
-                <p>Sí. Puedes empezar en una sola PC y, cuando lo necesites, activar el modo en red con MariaDB para conectar varias cajas, oficina y bodega compartiendo el mismo inventario en tiempo real.</p>
-            </div>
-            <div class="faq-item">
-                <h4>¿Mis datos se borran cuando actualizo el programa?</h4>
-                <p>Nunca. Tu base de datos, respaldos y configuración se guardan en una carpeta protegida e independiente del programa, para que cada actualización sea totalmente segura.</p>
-            </div>
-            <div class="faq-item">
-                <h4>¿Funciona fuera de Ecuador?</h4>
-                <p>Sí, está pensado para toda Latinoamérica. Desde Configuración puedes adaptar el impuesto y moneda de tu país (Ecuador, Perú, Panamá y más) en segundos.</p>
-            </div>
-        </div>
-    </section>
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">⭐</div>
+                    <h3>Fidelización de Clientes</h3>
+                    <p>Haz que tus clientes regresen siempre con un sistema integrado de acumulación de puntos, premios e historial completo de compras y créditos.</p>
+                </div>
 
-    <!-- CTA Banner -->
-    <section>
-        <div class="cta-banner">
-            <h2>¿Listo para profesionalizar la administración de tu florería?</h2>
-            <p>Escríbeme directamente y te envío el enlace oficial de Microsoft Store junto con la asesoría para dejarlo funcionando hoy mismo.</p>
-            <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20vengo%20de%20la%20p%C3%A1gina%20web%20de%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-emerald">💬 Hablar con Vinicio por WhatsApp</a>
-        </div>
-    </section>
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">🥀</div>
+                    <h3>Lotes, Frescura y Merma</h3>
+                    <p>Controla vencimientos por lote, recibe alertas tempranas para rotar la flor antes de perder dinero y registra daños sin descuadrar tu caja.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">🏦</div>
+                    <h3>Caja, Bancos, Préstamos y Cobranzas</h3>
+                    <p>Arqueo de caja guiado, control de transferencias bancarias, registro de préstamos (propios y a terceros), gastos operativos y cartera de cobranzas.</p>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon" aria-hidden="true">👨‍💼</div>
+                    <h3>Empleados, Asistencia y 5 Roles</h3>
+                    <p>Asigna permisos exactos por rol (Administrador, Cajero, Vendedor, Bodeguero y Contador) y lleva el control de asistencia de tu equipo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tecnología, Red y Seguridad -->
+        <section id="seguridad">
+            <div class="section-header">
+                <h2>Tecnología sólida que <span>protege tu negocio</span></h2>
+                <p>Diseñado para trabajar sin interrupciones todos los días, desde una laptop pequeña hasta una red de varias computadoras.</p>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <h4>🖥️ 1 PC o Varias en Red</h4>
+                    <p>Empieza en una sola computadora sin internet (SQLite) y, cuando crezcas, conecta varias cajas y bodegas en red local (MariaDB) sin perder tus datos.</p>
+                </div>
+                <div class="tech-card">
+                    <h4>🔒 Cifrado Anti-Cortes de Luz</h4>
+                    <p>Tu base de datos permanece cifrada en disco con guardado atómico para evitar daños si se va la energía eléctrica a mitad de una venta.</p>
+                </div>
+                <div class="tech-card">
+                    <h4>☁️ Respaldo Local y en la Nube</h4>
+                    <p>Copias de seguridad automáticas en tu equipo y en la nube (Backblaze B2) para que nunca pierdas tu historial ni tu inventario.</p>
+                </div>
+                <div class="tech-card">
+                    <h4>🌎 Multipaís y Cualquier Pantalla</h4>
+                    <p>Configura el impuesto de tu país (IVA, IGV, ITBMS) en segundos. Interfaz adaptable con zoom integrado desde laptops de 13" hasta monitores 4K.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonios -->
+        <section id="testimonios">
+            <div class="section-header">
+                <h2>Lo que dicen <span>los floristas</span></h2>
+                <p>Negocios reales que dejaron atrás los cuadernos y las hojas de cálculo desordenadas.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <div>
+                        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="testimonial-quote">"Antes vendíamos bien en fechas fuertes, pero al final del mes no sabíamos cuánto realmente quedaba libre. Con las recetas y el control de merma de Zenit por fin vemos la ganancia real."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Andrea Morales</strong>
+                        <span>Florería Detalles del Valle — Quito</span>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <div>
+                        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="testimonial-quote">"Lo que más me salvó fue el aviso de lotes por vencer y que no depende de internet. En nuestro punto de venta a veces falla la señal y con Zenit seguimos imprimiendo recibos sin parar."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Carlos Mendoza</strong>
+                        <span>Distribuidora Rosa Real — Ambato</span>
+                    </div>
+                </article>
+
+                <article class="testimonial-card">
+                    <div>
+                        <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+                        <p class="testimonial-quote">"El cierre de caja por turnos nos quitó dolores de cabeza todos los días. Ahora cada vendedora entra con su usuario y en dos minutos cuadramos efectivo y transferencias."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Lucía Paredes</strong>
+                        <span>Taller Floral Jardín Sur — Cuenca</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Licencias y Promoción 50 Fundadores -->
+        <section id="planes">
+            <div class="section-header">
+                <h2>Regalamos <span>50 Licencias Vitalicias</span> de lanzamiento</h2>
+                <p>Descarga Zenit Florería directo desde Microsoft Store, pruébalo en tu negocio y asegura tu licencia de por vida sin costo si entras entre las primeras 50 florerías.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="price-card">
+                    <div>
+                        <div class="price-title">Descarga Directa</div>
+                        <div class="price-amount">$0 <span>/ Prueba 30 días</span></div>
+                        <ul class="price-list">
+                            <li>Instalación oficial y segura vía Microsoft Store</li>
+                            <li>Acceso completo a los 16 módulos del sistema</li>
+                            <li>Funciona offline en Windows 10 y Windows 11</li>
+                            <li>Ideal para probar con tus propias flores y recetas</li>
+                        </ul>
+                    </div>
+                    <div class="card-actions">
+                        <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="width: 100%;">⬇ Descargar en Microsoft Store</a>
+                    </div>
+                </div>
+
+                <div class="price-card featured">
+                    <span class="popular-tag">Solo 50 Cupos — Gratis</span>
+                    <div>
+                        <div class="price-title">Programa Fundadores</div>
+                        <div class="price-amount">GRATIS <span>/ Licencia Vitalicia</span></div>
+                        <ul class="price-list">
+                            <li><strong>Licencia de por vida $0</strong> para las 50 primeras florerías</li>
+                            <li>Cero mensualidades ni renovaciones anuales</li>
+                            <li>Actualizaciones y mejoras futuras incluidas</li>
+                            <li>Soporte directo por WhatsApp para arrancar rápido</li>
+                        </ul>
+                    </div>
+                    <div class="card-actions">
+                        <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="width: 100%;">⬇ 1. Instalar desde Microsoft Store</a>
+                        <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20ya%20instal%C3%A9%20Zenit%20Florer%C3%ADa%20y%20quiero%20reclamar%20uno%20de%20los%2050%20cupos%20de%20Licencia%20Vitalicia%20GRATIS" target="_blank" rel="noopener noreferrer" class="btn btn-emerald" style="width: 100%;">💬 2. Reclamar Cupo por WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preguntas Frecuentes (5 preguntas) -->
+        <section id="faq">
+            <div class="section-header">
+                <h2>Preguntas <span>frecuentes</span></h2>
+                <p>Resolvemos las dudas más comunes antes de instalar Zenit Florería en tu local.</p>
+            </div>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>¿Cómo obtengo una de las 50 licencias vitalicias gratis?</h3>
+                    <p>Solo instala Zenit Florería desde el botón oficial de Microsoft Store y escríbenos por WhatsApp con el nombre de tu florería para activar tu licencia permanente dentro de los 50 cupos de fundadores.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Necesito internet para poder vender?</h3>
+                    <p>No. Zenit trabaja 100% local en tu computadora Windows, así que nunca te quedas sin atender clientes si falla la señal. El internet solo se usa cuando quieres subir respaldos a la nube.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Qué impresoras de recibos o tickets son compatibles?</h3>
+                    <p>Funciona con impresoras térmicas estándar de 58 mm y 80 mm en Windows, además de impresoras normales de tinta/láser para imprimir cotizaciones, reportes, etiquetas y catálogos en PDF.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Sirve si tengo más de una computadora?</h3>
+                    <p>Sí. Puedes empezar en una sola PC y, cuando crezcas, activar el modo en red con MariaDB para conectar varias cajas, oficina y bodega compartiendo el mismo inventario en tiempo real.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Mis datos se borran cuando actualizo el programa?</h3>
+                    <p>Nunca. Tu base de datos cifrada, respaldos y configuración se guardan en una carpeta protegida e independiente del programa, y además puedes configurar impuestos de cualquier país de Latinoamérica.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Banner -->
+        <section>
+            <div class="cta-banner">
+                <h2>Asegura tu Licencia Vitalicia Gratis antes de que se agoten los 50 cupos</h2>
+                <p>Descarga Zenit Florería directo de la tienda oficial de Microsoft y escríbeme por WhatsApp para activarla hoy mismo en tu negocio.</p>
+                <div class="cta-actions">
+                    <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-gold">⬇ Descargar en Microsoft Store</a>
+                    <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20uno%20de%20los%2050%20cupos%20de%20Zenit%20Florer%C3%ADa" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">💬 Hablar con Vinicio por WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
         <p><strong>Zenit Florería</strong> — Hecho por floristas, para floristas</p>
         <p style="margin-top: 0.45rem;">Desarrollado en Ecuador 🇪🇨 | Soporte Directo: +593 99 534 5683</p>
     </footer>
 
-    <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20vengo%20de%20la%20p%C3%A1gina%20web%20de%20Zenit%20Florer%C3%ADa" target="_blank" class="whatsapp-float">
+    <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20vengo%20de%20la%20p%C3%A1gina%20web%20de%20Zenit%20Florer%C3%ADa" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar a Vinicio por WhatsApp">
         💬 WhatsApp Directo
     </a>
+
+    <script>
+        // Fachada ligera de YouTube: carga el iframe solo al hacer clic
+        document.getElementById('yt-facade-btn').addEventListener('click', function () {
+            var container = document.getElementById('yt-player-box');
+            container.innerHTML = '<iframe src="https://www.youtube.com/embed/ozgLlPrDQq8?autoplay=1&rel=0" title="Zenit POS Florería | Video Demostrativo Oficial" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+        });
+    </script>
 
 </body>
 </html>
