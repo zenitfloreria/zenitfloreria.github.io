@@ -656,10 +656,10 @@
             font-weight: 800;
         }
 
-        /* Tecnología y Seguridad */
+        /* Tecnología y Seguridad (6 cuadros: 2 filas de 3) */
         .tech-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
             gap: 1.5rem;
         }
 
@@ -667,13 +667,19 @@
             background: linear-gradient(180deg, var(--bg-elevated) 0%, var(--bg-surface) 100%);
             border: 1px solid var(--border-subtle);
             border-radius: 16px;
-            padding: 1.6rem;
+            padding: 1.7rem;
+            transition: border-color 0.25s ease, transform 0.25s ease;
         }
 
-        .tech-card h4 {
+        .tech-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
+        }
+
+        .tech-card h3 {
             color: var(--gold-light);
-            font-size: 1.05rem;
-            margin-bottom: 0.55rem;
+            font-size: 1.06rem;
+            margin-bottom: 0.6rem;
             display: flex;
             align-items: center;
             gap: 8px;
@@ -681,7 +687,7 @@
 
         .tech-card p {
             color: var(--text-muted);
-            font-size: 0.9rem;
+            font-size: 0.91rem;
         }
 
         /* Testimonios */
@@ -1112,7 +1118,7 @@
             </div>
         </section>
 
-        <!-- Tecnología, Red y Seguridad -->
+        <!-- Tecnología, Red y Seguridad (6 cuadros: 2 filas de 3) -->
         <section id="seguridad">
             <div class="section-header">
                 <h2>Tecnología sólida que <span>protege tu negocio</span></h2>
@@ -1121,20 +1127,28 @@
 
             <div class="tech-grid">
                 <div class="tech-card">
-                    <h4>🖥️ 1 PC o Varias en Red</h4>
+                    <h3>🖥️ 1 PC o Varias en Red</h3>
                     <p>Empieza en una sola computadora sin internet (SQLite) y, cuando crezcas, conecta varias cajas y bodegas en red local (MariaDB) sin perder tus datos.</p>
                 </div>
                 <div class="tech-card">
-                    <h4>🔒 Cifrado Anti-Cortes de Luz</h4>
+                    <h3>🔒 Cifrado Anti-Cortes de Luz</h3>
                     <p>Tu base de datos permanece cifrada en disco con guardado atómico para evitar daños si se va la energía eléctrica a mitad de una venta.</p>
                 </div>
                 <div class="tech-card">
-                    <h4>☁️ Respaldo Local y en la Nube</h4>
-                    <p>Copias de seguridad automáticas en tu equipo y en la nube (Backblaze B2) para que nunca pierdas tu historial ni tu inventario.</p>
+                    <h3>☁️ Respaldo Local y en la Nube</h3>
+                    <p>Copias de seguridad automáticas en tu equipo y en la nube (Backblaze B2) con credenciales protegidas en el almacén seguro de Windows.</p>
                 </div>
                 <div class="tech-card">
-                    <h4>🌎 Multipaís y Cualquier Pantalla</h4>
-                    <p>Configura el impuesto de tu país (IVA, IGV, ITBMS) en segundos. Interfaz adaptable con zoom integrado desde laptops de 13" hasta monitores 4K.</p>
+                    <h3>🌎 Multipaís y Cualquier Pantalla</h3>
+                    <p>Configura el impuesto de tu país (IVA, IGV, ITBMS) en segundos. Interfaz adaptable con zoom integrado (80%–125%) desde laptops de 13" hasta 4K.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>🔄 Actualizaciones Sin Riesgo</h3>
+                    <p>Tus datos, respaldos y licencia viven en una carpeta independiente del programa (AppData), garantizando que ninguna actualización borre tu historial.</p>
+                </div>
+                <div class="tech-card">
+                    <h3>🖨️ Tickets Directos y PDF</h3>
+                    <p>Impresión directa y veloz en impresoras térmicas de Windows, además de generación automática de etiquetas, reportes y catálogos en PDF.</p>
                 </div>
             </div>
         </section>
@@ -1220,7 +1234,7 @@
                     </div>
                     <div class="card-actions">
                         <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="width: 100%;">⬇ 1. Instalar desde Microsoft Store</a>
-                        <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20ya%20instal%C3%A9%20Zenit%20Florer%C3%ADa%20y%20quiero%20reclamar%20uno%20de%20los%2050%20cupos%20de%20Licencia%20Vitalicia%20GRATIS" target="_blank" rel="noopener noreferrer" class="btn btn-emerald" style="width: 100%;">💬 2. Reclamar Cupo por WhatsApp</a>
+                        <a href="https://wa.me/593995345683?text=Hola%20equipo%20de%20Zenit,%20ya%20instal%C3%A9%20Zenit%20Florer%C3%ADa%20y%20quiero%20reclamar%20uno%20de%20los%2050%20cupos%20de%20Licencia%20Vitalicia%20GRATIS" target="_blank" rel="noopener noreferrer" class="btn btn-emerald" style="width: 100%;">💬 2. Reclamar Cupo por WhatsApp</a>
                     </div>
                 </div>
             </div>
@@ -1261,10 +1275,10 @@
         <section>
             <div class="cta-banner">
                 <h2>Asegura tu Licencia Vitalicia Gratis antes de que se agoten los 50 cupos</h2>
-                <p>Descarga Zenit Florería directo de la tienda oficial de Microsoft y escríbeme por WhatsApp para activarla hoy mismo en tu negocio.</p>
+                <p>Descarga Zenit Florería directo de la tienda oficial de Microsoft y escríbenos por WhatsApp para activarla hoy mismo en tu negocio.</p>
                 <div class="cta-actions">
                     <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-gold">⬇ Descargar en Microsoft Store</a>
-                    <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20uno%20de%20los%2050%20cupos%20de%20Zenit%20Florer%C3%ADa" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">💬 Hablar con Vinicio por WhatsApp</a>
+                    <a href="https://wa.me/593995345683?text=Hola%20equipo%20de%20Zenit,%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20uno%20de%20los%2050%20cupos%20de%20Zenit%20Florer%C3%ADa" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">💬 Hablar con Zenit por WhatsApp</a>
                 </div>
             </div>
         </section>
@@ -1275,7 +1289,7 @@
         <p style="margin-top: 0.45rem;">Desarrollado en Ecuador 🇪🇨 | Soporte Directo: +593 99 534 5683</p>
     </footer>
 
-    <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20vengo%20de%20la%20p%C3%A1gina%20web%20de%20Zenit%20Florer%C3%ADa" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar a Vinicio por WhatsApp">
+    <a href="https://wa.me/593995345683?text=Hola%20equipo%20de%20Zenit,%20vengo%20de%20la%20p%C3%A1gina%20web%20de%20Zenit%20Florer%C3%ADa" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar a Zenit Florería por WhatsApp">
         💬 WhatsApp Directo
     </a>
 
