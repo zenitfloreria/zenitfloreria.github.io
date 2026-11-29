@@ -166,7 +166,7 @@
             transform: translateY(-2px);
         }
 
-        /* Portada 100% Pantalla Completa con texto compacto abajo a la izquierda */
+        /* Portada 100% Pantalla Completa */
         .hero-cover {
             position: relative;
             width: 100%;
@@ -182,7 +182,6 @@
             padding: 7rem 5% 3.5rem;
         }
 
-        /* Degradado suave abajo y a la izquierda para no oscurecer la foto */
         .hero-cover::before {
             content: '';
             position: absolute;
@@ -193,8 +192,8 @@
             background: linear-gradient(
                 90deg,
                 rgba(7, 13, 25, 0.85) 0%,
-                rgba(7, 13, 25, 0.48) 36%,
-                rgba(7, 13, 25, 0.05) 68%,
+                rgba(7, 13, 25, 0.45) 34%,
+                rgba(7, 13, 25, 0.05) 66%,
                 rgba(7, 13, 25, 0) 100%
             ),
             linear-gradient(
@@ -209,7 +208,7 @@
         .hero-content {
             position: relative;
             z-index: 2;
-            max-width: 430px;
+            max-width: 390px;
         }
 
         .badge-gold {
@@ -228,7 +227,7 @@
         }
 
         .hero-cover h1 {
-            font-size: clamp(1.75rem, 3vw, 2.55rem);
+            font-size: clamp(1.7rem, 2.8vw, 2.4rem);
             font-weight: 800;
             line-height: 1.15;
             letter-spacing: -0.6px;
@@ -245,7 +244,7 @@
 
         .hero-cover p {
             color: #e2e8f0;
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             font-weight: 500;
             margin-bottom: 1.5rem;
             text-shadow: 0 2px 6px rgba(0,0,0,0.9);
@@ -346,120 +345,36 @@
             border: 0;
         }
 
-        /* Dashboard Preview */
-        .dashboard-preview {
+        /* Captura Real del Dashboard */
+        .dashboard-frame {
             background: var(--bg-surface);
-            border: 1px solid var(--border);
-            border-radius: 18px;
-            padding: 1.5rem;
-            max-width: 980px;
+            border: 1.5px solid var(--border);
+            border-radius: 20px;
+            padding: 1rem;
+            max-width: 1040px;
             margin: 0 auto;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
-            text-align: left;
+            box-shadow: 0 25px 65px rgba(0, 0, 0, 0.65);
         }
 
-        .thermometers {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1rem;
-            margin-bottom: 1.25rem;
-        }
-
-        .thermo-card {
-            background: var(--bg-elevated);
-            border: 1px solid var(--border-subtle);
+        .dashboard-frame img {
+            width: 100%;
+            height: auto;
+            display: block;
             border-radius: 12px;
-            padding: 1.1rem;
         }
 
-        .thermo-label {
-            font-size: 0.78rem;
-            color: var(--text-muted);
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-bottom: 0.35rem;
-        }
-
-        .thermo-value {
-            font-size: 1.55rem;
-            font-weight: 800;
-            color: var(--text-main);
-        }
-
-        .thermo-value.gold { color: var(--gold-light); }
-        .thermo-value.green { color: var(--emerald); }
-
-        .thermo-trend {
-            font-size: 0.78rem;
-            color: var(--emerald);
-            margin-top: 0.25rem;
-        }
-
-        .dash-bottom {
-            display: grid;
-            grid-template-columns: 1.4fr 1fr;
-            gap: 1rem;
-        }
-
-        .dash-box {
-            background: var(--bg-elevated);
-            border: 1px solid var(--border-subtle);
-            border-radius: 12px;
-            padding: 1.1rem;
-        }
-
-        .dash-box h4 {
+        .dashboard-caption {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.5rem;
+            margin-top: 1.4rem;
             font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        .dashboard-caption span strong {
             color: var(--gold-light);
-            margin-bottom: 0.8rem;
-        }
-
-        .alert-row {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0.5rem 0;
-            border-bottom: 1px solid var(--border-subtle);
-            font-size: 0.84rem;
-        }
-
-        .alert-row:last-child { border-bottom: none; }
-
-        .tag-warn {
-            background: rgba(245, 158, 11, 0.15);
-            color: #fbbf24;
-            padding: 2px 8px;
-            border-radius: 6px;
-            font-size: 0.75rem;
-            font-weight: 600;
-        }
-
-        .tag-ok {
-            background: rgba(16, 185, 129, 0.15);
-            color: #34d399;
-            padding: 2px 8px;
-            border-radius: 6px;
-            font-size: 0.75rem;
-            font-weight: 600;
-        }
-
-        .quick-actions {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 0.6rem;
-        }
-
-        .qa-btn {
-            background: rgba(212, 175, 55, 0.1);
-            border: 1px solid var(--border);
-            color: var(--text-main);
-            padding: 0.6rem 0.9rem;
-            border-radius: 8px;
-            font-size: 0.82rem;
-            font-weight: 700;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
         }
 
         /* Módulos */
@@ -697,7 +612,6 @@
         @media (max-width: 860px) {
             nav a.nav-link { display: none; }
             .exp-grid { grid-template-columns: 1fr; gap: 2rem; }
-            .dash-bottom { grid-template-columns: 1fr; }
             .hero-cover {
                 padding-top: 8rem;
                 background-position: 65% center;
@@ -732,7 +646,7 @@
         </nav>
     </header>
 
-    <!-- Portada 100% ancho con texto compacto abajo a la izquierda -->
+    <!-- Portada 100% ancho -->
     <section class="hero-cover">
         <div class="hero-content">
             <div class="badge-gold">🌿 Hecho por floristas, para floristas</div>
@@ -787,63 +701,21 @@
         </div>
     </section>
 
-    <!-- Indicadores Financieros / Panel -->
+    <!-- Panel Real del Sistema -->
     <section id="tablero">
         <div class="section-header">
             <h2>Control financiero claro en <span>tiempo real</span></h2>
-            <p>Visualiza los cuatro indicadores vitales de tu florería desde el primer segundo que abres el sistema.</p>
+            <p>Así luce el Dashboard principal de Zenit POS: ventas del día, ganancia real del mes, alertas de frescura y evolución semanal en una sola vista.</p>
         </div>
 
-        <div class="dashboard-preview">
-            <div class="thermometers">
-                <div class="thermo-card">
-                    <div class="thermo-label">Ventas de Hoy</div>
-                    <div class="thermo-value">$485.50</div>
-                    <div class="thermo-trend">↑ 28 recibos emitidos hoy</div>
-                </div>
-                <div class="thermo-card">
-                    <div class="thermo-label">Ganancia Real Neta</div>
-                    <div class="thermo-value gold">$194.20</div>
-                    <div class="thermo-trend">✓ Descontado costo y merma</div>
-                </div>
-                <div class="thermo-card">
-                    <div class="thermo-label">Efectivo en Caja</div>
-                    <div class="thermo-value green">$310.00</div>
-                    <div class="thermo-trend">✓ Cuadre exacto por turno</div>
-                </div>
-                <div class="thermo-card">
-                    <div class="thermo-label">Cuentas por Cobrar</div>
-                    <div class="thermo-value">$142.00</div>
-                    <div class="thermo-trend" style="color: #fbbf24;">3 clientes con saldo</div>
-                </div>
-            </div>
+        <div class="dashboard-frame">
+            <img src="dashboard-zenit.jpg" alt="Panel principal de Zenit POS Florería con ventas, ganancia real, alertas de vencimiento y gráficos">
+        </div>
 
-            <div class="dash-bottom">
-                <div class="dash-box">
-                    <h4>Alertas Inteligentes de Inventario y Frescura</h4>
-                    <div class="alert-row">
-                        <span>🌹 Rosa Freedom (Lote Post-cosecha)</span>
-                        <span class="tag-warn">Rotar hoy (3 días)</span>
-                    </div>
-                    <div class="alert-row">
-                        <span>🌻 Girasol Estándar</span>
-                        <span class="tag-ok">Stock óptimo (85 tallos)</span>
-                    </div>
-                    <div class="alert-row">
-                        <span>🌿 Gypsophila & Follaje</span>
-                        <span class="tag-warn">Stock mínimo (4 bonches)</span>
-                    </div>
-                </div>
-
-                <div class="dash-box">
-                    <h4>Accesos Directos de Operación</h4>
-                    <div class="quick-actions">
-                        <div class="qa-btn"><span>+ NUEVA VENTA / RECIBO</span><span>F2</span></div>
-                        <div class="qa-btn"><span>🥀 REGISTRAR PRODUCTO DAÑADO</span><span>F4</span></div>
-                        <div class="qa-btn"><span>🔒 CIERRE DE CAJA Y RESPALDO</span><span>F9</span></div>
-                    </div>
-                </div>
-            </div>
+        <div class="dashboard-caption">
+            <span><strong>✓</strong> Ventas por canal y sucursal</span>
+            <span><strong>✓</strong> Alertas automáticas de lotes por vencer</span>
+            <span><strong>✓</strong> Ganancia neta descontando costos y gastos</span>
         </div>
     </section>
 
