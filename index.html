@@ -314,6 +314,70 @@
             margin: 0 auto;
         }
 
+        /* Sección Fotografía Realista en Florería */
+        .showcase-split {
+            display: grid;
+            grid-template-columns: 1.15fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+            background: var(--bg-surface);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 2rem;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+        }
+
+        .showcase-img-wrap {
+            border-radius: 16px;
+            overflow: hidden;
+            border: 2px solid var(--border);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+        }
+
+        .showcase-img-wrap img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .showcase-content h3 {
+            font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .showcase-content h3 span {
+            color: var(--gold-light);
+        }
+
+        .showcase-content p {
+            color: var(--text-muted);
+            font-size: 0.98rem;
+            margin-bottom: 1.25rem;
+        }
+
+        .showcase-bullets {
+            list-style: none;
+            margin-bottom: 1.8rem;
+        }
+
+        .showcase-bullets li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 0.75rem;
+            font-size: 0.94rem;
+            color: var(--text-main);
+        }
+
+        .showcase-bullets li span {
+            color: var(--gold);
+            font-weight: 800;
+        }
+
+        /* Dashboard Preview */
         .dashboard-preview {
             background: var(--bg-surface);
             border: 1px solid var(--border);
@@ -606,8 +670,9 @@
             transform: scale(1.05);
         }
 
-        @media (max-width: 768px) {
+        @media (max-width: 860px) {
             nav a.nav-link { display: none; }
+            .showcase-split { grid-template-columns: 1fr; padding: 1.4rem; }
             .dash-bottom { grid-template-columns: 1fr; }
             .hero { padding-top: 3.2rem; }
         }
@@ -625,7 +690,7 @@
         </a>
         <nav>
             <a href="#video-demo" class="nav-link">Video Demo</a>
-            <a href="#tablero" class="nav-link">Panel</a>
+            <a href="#experiencia" class="nav-link">En el Taller</a>
             <a href="#modulos" class="nav-link">Módulos</a>
             <a href="#planes" class="nav-link">Licencias</a>
             <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20quiero%20informaci%C3%B3n%20sobre%20el%20sistema%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-gold">WhatsApp Directo</a>
@@ -658,6 +723,25 @@
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
                     allowfullscreen>
                 </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nueva sección con la foto de la florista trabajando con Zenit -->
+    <section id="experiencia">
+        <div class="showcase-split">
+            <div class="showcase-img-wrap">
+                <img src="florista-zenit.jpg" alt="Florista gestionando ventas e inventario en laptop con Zenit POS">
+            </div>
+            <div class="showcase-content">
+                <h3>Pensado para el ritmo real de <span>tu mesa de trabajo</span></h3>
+                <p>Mientras armas ramos, atiendes pedidos por WhatsApp y recibes flor fresca, necesitas un sistema rápido que no te haga perder tiempo con pasos innecesarios.</p>
+                <ul class="showcase-bullets">
+                    <li><span>✓</span> <div><strong>Descuento automático por receta:</strong> Al vender un arreglo, Zenit descuenta cada tallo, follaje y envoltura de tu inventario.</div></li>
+                    <li><span>✓</span> <div><strong>Control de turnos y empleados:</strong> Cada vendedor opera con su usuario y al final del día cuadras efectivo y transferencias sin errores.</div></li>
+                    <li><span>✓</span> <div><strong>Funciona con o sin internet:</strong> Ideal tanto para locales comerciales como para puntos de venta de alto movimiento.</div></li>
+                </ul>
+                <a href="#planes" class="btn btn-gold">Descargar Prueba de 30 Días</a>
             </div>
         </div>
     </section>
