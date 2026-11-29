@@ -89,3 +89,470 @@
             justify-content: center;
             gap: 8px;
             padding: 0.75rem 1.4rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: none;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: #022c22;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            color: #ffffff;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+        }
+
+        .btn-outline:hover {
+            border-color: var(--primary);
+            background-color: rgba(16, 185, 129, 0.1);
+        }
+
+        .hero {
+            padding: 5rem 5% 4rem;
+            max-width: 1150px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.15);
+            color: var(--primary);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            padding: 0.35rem 0.9rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.2rem, 5vw, 3.6rem);
+            font-weight: 800;
+            line-height: 1.15;
+            letter-spacing: -1px;
+            margin-bottom: 1.25rem;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(90deg, #10b981, #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1.15rem;
+            max-width: 700px;
+            margin: 0 auto 2.25rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1.5rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.5rem;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .stat-item h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        .stat-item p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        section {
+            padding: 4.5rem 5%;
+            max-width: 1150px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        .section-header h2 {
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.8rem;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: var(--primary);
+            background: var(--bg-card-hover);
+        }
+
+        .card-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 10px;
+            background: rgba(16, 185, 129, 0.12);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .video-wrapper {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 1rem;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+            background: #05080f;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .price-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .price-card.featured {
+            border: 2px solid var(--primary);
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.12);
+        }
+
+        .popular-tag {
+            position: absolute;
+            top: -13px;
+            right: 20px;
+            background: var(--primary);
+            color: #022c22;
+            font-size: 0.75rem;
+            font-weight: 800;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            text-transform: uppercase;
+        }
+
+        .price-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .price-amount {
+            font-size: 2.4rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .price-amount span {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        .price-list {
+            list-style: none;
+            margin: 1.5rem 0 2rem;
+        }
+
+        .price-list li {
+            margin-bottom: 0.75rem;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .price-list li::before {
+            content: "✓";
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 3rem 5%;
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        footer strong {
+            color: var(--text-main);
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            background-color: #25d366;
+            color: #ffffff;
+            padding: 0.85rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.35);
+            z-index: 999;
+            transition: transform 0.2s;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            nav a.hide-mobile {
+                display: none;
+            }
+            .hero {
+                padding-top: 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌿 Zenit <span>Florería</span></div>
+        <nav>
+            <a href="#modulos" class="hide-mobile">Módulos</a>
+            <a href="#demo" class="hide-mobile">Video Demo</a>
+            <a href="#planes" class="hide-mobile">Licencias</a>
+            <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20quiero%20informaci%C3%B3n%20sobre%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-primary">Soporte WhatsApp</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="badge">✨ Disponible oficialmente en Microsoft Store para Windows</div>
+        <h1>Controla cada tallo, venta y dólar de <span>tu florería</span></h1>
+        <p>El sistema POS y administrativo diseñado desde la experiencia real del negocio floral. Mide tu ganancia neta real, evita pérdidas por merma y cierra tu caja en segundos.</p>
+        
+        <div class="hero-buttons">
+            <a href="#planes" class="btn btn-primary">⬇ Probar Gratis 30 Días</a>
+            <a href="#demo" class="btn btn-outline">▶ Ver cómo funciona</a>
+        </div>
+
+        <div class="hero-stats">
+            <div class="stat-item">
+                <h3>100%</h3>
+                <p>Enfocado en florerías reales</p>
+            </div>
+            <div class="stat-item">
+                <h3>30 Días</h3>
+                <p>De prueba sin compromiso</p>
+            </div>
+            <div class="stat-item">
+                <h3>Respaldo</h3>
+                <p>Cifrado automático por turno</p>
+            </div>
+            <div class="stat-item">
+                <h3>Local + Nube</h3>
+                <p>Trabaja incluso sin internet</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="modulos">
+        <div class="section-header">
+            <h2>Todo lo que tu florería necesita en un solo lugar</h2>
+            <p>Olvídate de los cuadernos sueltos y las cuentas aproximadas. Zenit organiza toda tu operación diaria.</p>
+        </div>
+
+        <div class="grid-3">
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h3>Dashboard Ejecutivo</h3>
+                <p>Visualiza en tiempo real los 4 termómetros clave de tu negocio: Ventas de Hoy, Ganancia Real, Efectivo en Caja y Cuentas por Cobrar.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💐</div>
+                <h3>POS, Arreglos y Recibos</h3>
+                <p>Vende flores por tallo, bonches o arreglos armados en segundos. Emite recibos profesionales con tu logotipo y saldos acumulados.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🥀</div>
+                <h3>Control de Daños y Frescura</h3>
+                <p>Registra la merma y recibe alertas tempranas de stock crítico y frescura para rotar la flor antes de perder dinero.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">💰</div>
+                <h3>Caja, Bancos y Cobranzas</h3>
+                <p>Control exacto de efectivo en caja, transferencias bancarias, préstamos y cuentas por cobrar con cierre de turno guiado.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📈</div>
+                <h3>Informes de Ganancia Real</h3>
+                <p>Conoce exactamente cuánto te queda limpio después de restar costos de flor, insumos, gastos operativos y merma.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🔒</div>
+                <h3>Seguridad y Respaldo Cifrado</h3>
+                <p>Tus datos siempre están protegidos en tu computadora con respaldos cifrados automáticos al finalizar cada turno.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="demo">
+        <div class="section-header">
+            <h2>Mira Zenit Florería en acción</h2>
+            <p>Un recorrido rápido por la interfaz del sistema, ventas, control de caja y reportes.</p>
+        </div>
+
+        <div class="video-wrapper">
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/ID_DEL_VIDEO" title="Demostración Zenit Florería" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="planes">
+        <div class="section-header">
+            <h2>Empieza hoy mismo sin riesgos</h2>
+            <p>Descarga el programa, pruébalo en tu negocio durante un mes completo y decide con total tranquilidad.</p>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="price-card">
+                <div>
+                    <div class="price-title">Prueba Completa</div>
+                    <div class="price-amount">$0 <span>/ 30 días</span></div>
+                    <ul class="price-list">
+                        <li>Acceso a todos los módulos del sistema</li>
+                        <li>Ventas, inventario, daños y cierre de caja</li>
+                        <li>Instalación rápida desde Microsoft Store</li>
+                        <li>Acompañamiento inicial por WhatsApp</li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20quiero%20el%20enlace%20para%20descargar%20la%20prueba%20gratis%20de%2030%20d%C3%ADas%20de%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-outline" style="width: 100%;">Solicitar Prueba de 30 Días</a>
+            </div>
+
+            <div class="price-card featured">
+                <span class="popular-tag">Oferta Lanzamiento</span>
+                <div>
+                    <div class="price-title">Licencia Vitalicia</div>
+                    <div class="price-amount">Pago Único <span>/ Sin mensualidades</span></div>
+                    <ul class="price-list">
+                        <li>Uso ilimitado de por vida en tu equipo</li>
+                        <li>Sin cuotas mensuales ni cobros ocultos</li>
+                        <li>Actualizaciones incluidas</li>
+                        <li>Soporte directo con el desarrollador</li>
+                    </ul>
+                </div>
+                <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20me%20interesa%20la%20Licencia%20Vitalicia%20de%20lanzamiento%20de%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-primary" style="width: 100%;">Adquirir Licencia Vitalicia</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Zenit Florería</strong> — Software de Gestión Integral para Florerías</p>
+        <p style="margin-top: 0.4rem;">Desarrollado en Ecuador 🇪🇨 | Contacto directo: +593 99 534 5683</p>
+    </footer>
+
+    <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20vengo%20de%20la%20p%C3%A1gina%20web%20de%20Zenit%20Florer%C3%ADa" target="_blank" class="whatsapp-float">
+        💬 Chatear por WhatsApp
+    </a>
+
+</body>
+</html>
