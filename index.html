@@ -43,14 +43,14 @@
             overflow-x: hidden;
         }
 
-        /* Header flotante, no molesta a la gran foto */
+        /* Header flotante */
         header {
             position: absolute;
             top: 0;
             left: 0;
             width: 100%;
             z-index: 100;
-            background: linear-gradient(to bottom, rgba(7, 13, 25, 0.9) 0%, rgba(7, 13, 25, 0) 100%);
+            background: linear-gradient(to bottom, rgba(7, 13, 25, 0.85) 0%, rgba(7, 13, 25, 0) 100%);
             padding: 1.2rem 5%;
             display: flex;
             justify-content: space-between;
@@ -121,14 +121,14 @@
             align-items: center;
             justify-content: center;
             gap: 9px;
-            padding: 0.85rem 1.6rem;
+            padding: 0.82rem 1.5rem;
             border-radius: 12px;
             font-weight: 800;
             text-decoration: none;
             transition: all 0.22s ease;
             cursor: pointer;
             border: none;
-            font-size: 0.96rem;
+            font-size: 0.94rem;
         }
 
         .btn-gold {
@@ -154,7 +154,7 @@
         }
 
         .btn-outline {
-            background: rgba(7, 13, 25, 0.5);
+            background: rgba(7, 13, 25, 0.55);
             backdrop-filter: blur(8px);
             color: var(--text-main);
             border: 2px solid var(--gold);
@@ -162,25 +162,27 @@
 
         .btn-outline:hover {
             border-color: var(--gold-light);
-            background: rgba(212, 175, 55, 0.15);
+            background: rgba(212, 175, 55, 0.18);
             transform: translateY(-2px);
         }
 
-        /* Portada Gigante a Pantalla Completa (Hero) */
+        /* Portada 100% Pantalla Completa sin bordes negros y sin tapar a la florista */
         .hero-cover {
             position: relative;
             width: 100%;
+            max-width: 100%;
+            margin: 0;
             min-height: 100vh;
             display: flex;
             align-items: center;
-            justify-content: center;
-            text-align: center;
+            justify-content: flex-start;
+            text-align: left;
             background: url('florista-zenit.jpg') no-repeat center center;
             background-size: cover;
-            padding: 8rem 5% 5rem;
+            padding: 7rem 6% 4rem;
         }
 
-        /* Capa oscura superpuesta para que los textos dorados y blancos sean legibles */
+        /* Degradado solo del lado izquierdo para que la foto brille limpia a la derecha */
         .hero-cover::before {
             content: '';
             position: absolute;
@@ -189,10 +191,16 @@
             width: 100%;
             height: 100%;
             background: linear-gradient(
-                to bottom,
-                rgba(7, 13, 25, 0.75) 0%,
-                rgba(7, 13, 25, 0.6) 40%,
-                rgba(7, 13, 25, 0.95) 100%
+                90deg,
+                rgba(7, 13, 25, 0.92) 0%,
+                rgba(7, 13, 25, 0.72) 42%,
+                rgba(7, 13, 25, 0.12) 78%,
+                rgba(7, 13, 25, 0.05) 100%
+            ),
+            linear-gradient(
+                to top,
+                rgba(7, 13, 25, 0.95) 0%,
+                rgba(7, 13, 25, 0) 22%
             );
             z-index: 1;
         }
@@ -200,66 +208,58 @@
         .hero-content {
             position: relative;
             z-index: 2;
-            max-width: 900px;
-            margin-top: 1.5rem;
+            max-width: 540px;
+            margin-top: 1rem;
         }
 
         .badge-gold {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(7, 13, 25, 0.75);
+            background: rgba(7, 13, 25, 0.72);
             backdrop-filter: blur(8px);
             color: var(--gold-light);
-            border: 2px solid var(--gold);
-            padding: 0.5rem 1.2rem;
+            border: 1.5px solid var(--gold);
+            padding: 0.42rem 1rem;
             border-radius: 50px;
-            font-size: 0.88rem;
+            font-size: 0.82rem;
             font-weight: 700;
-            margin-bottom: 2rem;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            margin-bottom: 1.4rem;
         }
 
         .hero-cover h1 {
-            font-size: clamp(2.4rem, 5.5vw, 4.2rem);
-            font-weight: 850;
-            line-height: 1.1;
-            letter-spacing: -1px;
-            margin-bottom: 1.5rem;
-            text-shadow: 0 3px 8px rgba(0,0,0,0.9);
+            font-size: clamp(2rem, 3.8vw, 3.2rem);
+            font-weight: 800;
+            line-height: 1.12;
+            letter-spacing: -0.8px;
+            margin-bottom: 1.2rem;
+            text-shadow: 0 3px 10px rgba(0,0,0,0.8);
         }
 
         .hero-cover h1 span {
-            background: linear-gradient(135deg, var(--gold-light), #fff 70%);
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             text-shadow: none;
         }
 
-        .hero-cover h1 .highlight {
-            background: linear-gradient(135deg, var(--gold), var(--gold-light));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-
         .hero-cover p {
             color: #e2e8f0;
-            font-size: 1.25rem;
+            font-size: 1.06rem;
             font-weight: 500;
-            max-width: 760px;
-            margin: 0 auto 2.8rem;
-            text-shadow: 0 2px 5px rgba(0,0,0,0.9);
+            margin-bottom: 2rem;
+            text-shadow: 0 2px 6px rgba(0,0,0,0.85);
         }
 
         .hero-buttons {
             display: flex;
             flex-wrap: wrap;
-            gap: 1.2rem;
-            justify-content: center;
+            gap: 1rem;
+            justify-content: flex-start;
         }
 
         /* Secciones Generales */
-        section {
+        section:not(.hero-cover) {
             padding: 5rem 5%;
             max-width: 1200px;
             margin: 0 auto;
@@ -526,7 +526,7 @@
 
         .exp-text h3 {
             font-size: 2.1rem;
-            font-weight: 850;
+            font-weight: 800;
             line-height: 1.2;
             margin-bottom: 1.2rem;
         }
@@ -698,7 +698,18 @@
             nav a.nav-link { display: none; }
             .exp-grid { grid-template-columns: 1fr; gap: 2rem; }
             .dash-bottom { grid-template-columns: 1fr; }
-            .hero-cover { padding-top: 9rem; }
+            .hero-cover {
+                padding-top: 8rem;
+                background-position: 65% center;
+            }
+            .hero-cover::before {
+                background: linear-gradient(
+                    to top,
+                    rgba(7, 13, 25, 0.95) 0%,
+                    rgba(7, 13, 25, 0.7) 55%,
+                    rgba(7, 13, 25, 0.45) 100%
+                );
+            }
         }
     </style>
 </head>
@@ -721,16 +732,16 @@
         </nav>
     </header>
 
-    <!-- La gran portada a pantalla completa con la imagen de fondo -->
+    <!-- Portada 100% ancho con texto a la izquierda y florista libre a la derecha -->
     <section class="hero-cover">
         <div class="hero-content">
-            <div class="badge-gold">🌿 Pensado por floristas, para floristas</div>
-            <h1>Control total de tu florería, <br><span>tallo por tallo, venta por venta</span></h1>
-            <p>Mide tu ganancia neta real, evita pérdidas por merma y controla tus ventas, caja y stock en un solo sistema profesional diseñado para el ritmo real de tu mesa de trabajo.</p>
+            <div class="badge-gold">🌿 Hecho por floristas, para floristas</div>
+            <h1>Control total de tu florería, <span>tallo por tallo</span></h1>
+            <p>Mide tu ganancia neta real, evita pérdidas por merma y controla ventas, recetas y caja desde tu mostrador.</p>
             
             <div class="hero-buttons">
                 <a href="#planes" class="btn btn-gold">⬇ Probar Gratis 30 Días</a>
-                <a href="https://wa.me/593995345683?text=Hola%20Vinicio,%20quiero%20ver%20una%20demostraci%C3%B3n%20de%20Zenit%20Florer%C3%ADa" target="_blank" class="btn btn-outline">▶ Solicitar Demostración en Vivo</a>
+                <a href="#video-demo" class="btn btn-outline">▶ Ver Video Demo</a>
             </div>
         </div>
     </section>
@@ -759,7 +770,7 @@
         </div>
     </section>
 
-    <!-- Experiencia en Taller (Texto con beneficios, apoyando la portada) -->
+    <!-- Experiencia en Taller -->
     <section id="taller">
         <div class="experience-banner">
             <div class="exp-grid">
