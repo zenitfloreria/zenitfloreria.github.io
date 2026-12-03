@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zenit Florería | Software POS de 16 Módulos para Florerías</title>
-    <meta name="description" content="Sistema POS creado por floristas para floristas en Latinoamérica. Prueba 30 días gratis todo desbloqueado. Un solo pago de por vida, cero mensualidades. 50 licencias vitalicias gratis para fundadores.">
+    <meta name="description" content="Sistema POS creado por floristas para floristas en Latinoamérica. Prueba 30 días gratis todo desbloqueado. Licencia vitalicia de pago único ($100 USD regular — Hoy $0 para fundadores, quedan 37 de 50 cupos).">
     <link rel="canonical" href="https://zenitfloreria.github.io/">
     <link rel="icon" type="image/png" href="https://github.com/zenitfloreria.png">
 
@@ -12,14 +12,14 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://zenitfloreria.github.io/">
     <meta property="og:title" content="Zenit Florería | Software POS hecho por floristas, para floristas">
-    <meta property="og:description" content="16 módulos completos para tu florería en Windows. Prueba 30 días gratis todo desbloqueado. Un solo pago, cero mensualidades. ¡50 licencias vitalicias GRATIS!">
+    <meta property="og:description" content="16 módulos completos para tu florería en Windows. Prueba 30 días gratis todo desbloqueado. Licencia vitalicia de pago único ($100 regular — Hoy $0 para fundadores, quedan 37 de 50 cupos).">
     <meta property="og:image" content="https://zenitfloreria.github.io/florista-zenit.jpg">
     <meta property="og:locale" content="es_LA">
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Zenit Florería | Software POS para Florerías">
-    <meta name="twitter:description" content="30 días gratis con los 16 módulos desbloqueados. Un solo pago de por vida, sin mensualidades. Descarga oficial en Microsoft Store.">
+    <meta name="twitter:description" content="30 días gratis con los 16 módulos desbloqueados. Licencia vitalicia de pago único ($100 USD regular — Hoy $0 para fundadores).">
     <meta name="twitter:image" content="https://zenitfloreria.github.io/florista-zenit.jpg">
 
     <!-- Datos Estructurados para Google (JSON-LD) -->
@@ -38,7 +38,7 @@
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
-        "description": "Prueba gratuita de 30 días con los 16 módulos desbloqueados y Programa Fundadores con 50 licencias vitalicias gratis."
+        "description": "Prueba gratuita de 30 días con los 16 módulos desbloqueados y Programa Fundadores con licencia vitalicia gratis (valor regular $100 USD, quedan 37 de 50 cupos)."
       }
     }
     </script>
@@ -319,7 +319,7 @@
             justify-content: flex-start;
         }
 
-        /* Cintillo Promoción 50 Fundadores */
+        /* Cintillo Promoción Fundadores */
         .promo-bar {
             background: linear-gradient(90deg, #b89122, var(--gold-light), #b89122);
             color: #070d19;
@@ -690,7 +690,7 @@
             font-size: 0.91rem;
         }
 
-        /* Testimonios */
+        /* Testimonios con Avatar Circular */
         .testimonials-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -705,6 +705,12 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+
+        .testimonial-card:hover {
+            border-color: var(--gold);
+            transform: translateY(-4px);
         }
 
         .stars {
@@ -721,10 +727,58 @@
             margin-bottom: 1.4rem;
         }
 
+        .testimonial-footer {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-subtle);
+        }
+
+        .testimonial-avatar {
+            position: relative;
+            width: 50px;
+            height: 50px;
+            min-width: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--bg-elevated), #1e3156);
+            border: 2px solid var(--gold);
+            color: var(--gold-light);
+            font-weight: 800;
+            font-size: 0.96rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.22);
+        }
+
+        .testimonial-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        .avatar-flower-pin {
+            position: absolute;
+            bottom: -3px;
+            right: -3px;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: var(--bg-navy);
+            border: 1px solid var(--gold);
+            font-size: 0.68rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
         .testimonial-author strong {
             display: block;
             color: var(--gold-light);
             font-size: 0.95rem;
+            line-height: 1.25;
         }
 
         .testimonial-author span {
@@ -778,11 +832,23 @@
             margin-bottom: 0.4rem;
         }
 
+        .price-regular {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 0.15rem;
+        }
+
+        .price-regular s {
+            color: #f87171;
+            font-weight: 700;
+        }
+
         .price-amount {
             font-size: 2.35rem;
             font-weight: 800;
             color: var(--gold-light);
             margin-bottom: 0.5rem;
+            line-height: 1.15;
         }
 
         .price-amount span {
@@ -791,9 +857,42 @@
             font-weight: 500;
         }
 
+        .spots-badge {
+            background: rgba(16, 185, 129, 0.12);
+            border: 1px solid rgba(16, 185, 129, 0.42);
+            border-radius: 12px;
+            padding: 0.75rem 0.95rem;
+            margin: 0.85rem 0 1.25rem;
+        }
+
+        .spots-badge-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.83rem;
+            font-weight: 800;
+            color: #6ee7b7;
+            margin-bottom: 0.45rem;
+        }
+
+        .spots-bar {
+            width: 100%;
+            height: 7px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 99px;
+            overflow: hidden;
+        }
+
+        .spots-bar-fill {
+            width: 74%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--emerald), var(--gold-light));
+            border-radius: 99px;
+        }
+
         .price-list {
             list-style: none;
-            margin: 1.5rem 0 2rem;
+            margin: 1.2rem 0 2rem;
         }
 
         .price-list li {
@@ -966,8 +1065,8 @@
 
         <!-- Cintillo Promocional -->
         <div class="promo-bar" role="region" aria-label="Promoción de lanzamiento">
-            🎉 Sin mensualidades eternas: <strong>Un solo pago de por vida</strong> (y <strong>GRATIS $0</strong> para las primeras 50 florerías fundadoras).
-            <a href="#planes">Ver detalles →</a>
+            🔥 Licencia Vitalicia (Pago único regular <s>$100 USD</s>) → <strong>HOY GRATIS ($0)</strong> para fundadores • <strong>Quedan 37 de 50 cupos disponibles</strong>.
+            <a href="#planes">Reclamar cupo →</a>
         </div>
 
         <!-- Barra de Cifras Clave -->
@@ -1153,7 +1252,7 @@
             </div>
         </section>
 
-        <!-- Testimonios -->
+        <!-- Testimonios con Avatares Circulares -->
         <section id="testimonios">
             <div class="section-header">
                 <h2>Lo que dicen <span>los floristas</span></h2>
@@ -1166,9 +1265,15 @@
                         <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
                         <p class="testimonial-quote">"Antes vendíamos bien en fechas fuertes, pero al final del mes no sabíamos cuánto realmente quedaba libre. Con las recetas y el control de merma de Zenit por fin vemos la ganancia real."</p>
                     </div>
-                    <div class="testimonial-author">
-                        <strong>Andrea Morales</strong>
-                        <span>Florería Detalles del Valle — Quito</span>
+                    <div class="testimonial-footer">
+                        <div class="testimonial-avatar" aria-hidden="true">
+                            AM
+                            <span class="avatar-flower-pin">🌹</span>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Andrea Morales</strong>
+                            <span>Florería Detalles del Valle — Quito</span>
+                        </div>
                     </div>
                 </article>
 
@@ -1177,9 +1282,15 @@
                         <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
                         <p class="testimonial-quote">"Lo que más me salvó fue el aviso de lotes por vencer y que no depende de internet. En nuestro punto de venta a veces falla la señal y con Zenit seguimos imprimiendo recibos sin parar."</p>
                     </div>
-                    <div class="testimonial-author">
-                        <strong>Carlos Mendoza</strong>
-                        <span>Distribuidora Rosa Real — Ambato</span>
+                    <div class="testimonial-footer">
+                        <div class="testimonial-avatar" aria-hidden="true">
+                            CM
+                            <span class="avatar-flower-pin">💐</span>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Carlos Mendoza</strong>
+                            <span>Distribuidora Rosa Real — Ambato</span>
+                        </div>
                     </div>
                 </article>
 
@@ -1188,25 +1299,32 @@
                         <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
                         <p class="testimonial-quote">"El cierre de caja por turnos nos quitó dolores de cabeza todos los días. Ahora cada vendedora entra con su usuario y en dos minutos cuadramos efectivo y transferencias."</p>
                     </div>
-                    <div class="testimonial-author">
-                        <strong>Lucía Paredes</strong>
-                        <span>Taller Floral Jardín Sur — Cuenca</span>
+                    <div class="testimonial-footer">
+                        <div class="testimonial-avatar" aria-hidden="true">
+                            LP
+                            <span class="avatar-flower-pin">🌻</span>
+                        </div>
+                        <div class="testimonial-author">
+                            <strong>Lucía Paredes</strong>
+                            <span>Taller Floral Jardín Sur — Cuenca</span>
+                        </div>
                     </div>
                 </article>
             </div>
         </section>
 
-        <!-- Licencias y Promoción 50 Fundadores -->
+        <!-- Licencias y Promoción Fundadores -->
         <section id="planes">
             <div class="section-header">
                 <h2>30 días gratis todo desbloqueado. <span>Un solo pago, cero mensualidades</span></h2>
-                <p>Olvídate de pagar $50 o $60 todos los meses de por vida. Prueba Zenit Florería con sus 16 módulos completos durante 30 días sin costo y asegúralo con un único pago (o llévatelo GRATIS si entras entre los primeros 50 fundadores).</p>
+                <p>Olvídate de pagar $50 o $60 todos los meses de por vida. Prueba Zenit Florería con sus 16 módulos completos durante 30 días sin costo y asegúralo con un único pago (valor regular $100 USD — <strong>Hoy $0</strong> para los primeros 50 fundadores).</p>
             </div>
 
             <div class="pricing-grid">
                 <div class="price-card">
                     <div>
                         <div class="price-title">Prueba Completa 30 Días</div>
+                        <div class="price-regular">Sin tarjetas ni compromisos</div>
                         <div class="price-amount">$0 <span>/ 30 días todo desbloqueado</span></div>
                         <ul class="price-list">
                             <li><strong>Los 16 módulos 100% desbloqueados</strong> desde el primer minuto</li>
@@ -1221,20 +1339,32 @@
                 </div>
 
                 <div class="price-card featured">
-                    <span class="popular-tag">Pago Único — 50 Cupos Gratis</span>
+                    <span class="popular-tag">Pago Único — Fundadores</span>
                     <div>
                         <div class="price-title">Licencia Vitalicia (De Por Vida)</div>
-                        <div class="price-amount">Pago Único <span>/ Cero mensualidades</span></div>
+                        <div class="price-regular">Precio regular pago único: <s>$100 USD</s></div>
+                        <div class="price-amount">Hoy $0 <span>/ Cero mensualidades</span></div>
+
+                        <div class="spots-badge">
+                            <div class="spots-badge-top">
+                                <span>🔥 Quedan 37 de 50 cupos disponibles</span>
+                                <span>74% libre</span>
+                            </div>
+                            <div class="spots-bar" aria-hidden="true">
+                                <div class="spots-bar-fill"></div>
+                            </div>
+                        </div>
+
                         <ul class="price-list">
-                            <li><strong>Un solo pago para toda la vida:</strong> nada de rentas mensuales ni renovaciones anuales</li>
-                            <li><strong>GRATIS ($0)</strong> para las primeras 50 florerías fundadoras</li>
+                            <li><strong>Un solo pago para toda la vida:</strong> después de los 50 cupos costará $100 USD único pago, nunca mensualidades</li>
+                            <li><strong>GRATIS ($0)</strong> reclamando uno de los 37 cupos restantes</li>
                             <li>Actualizaciones, mejoras y los 16 módulos incluidos</li>
                             <li>Soporte directo por WhatsApp para dejar tu florería lista</li>
                         </ul>
                     </div>
                     <div class="card-actions">
                         <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="width: 100%;">⬇ 1. Instalar desde Microsoft Store</a>
-                        <a href="https://wa.me/593993570045?text=Hola%20equipo%20de%20Zenit,%20ya%20instal%C3%A9%20Zenit%20Florer%C3%ADa%20y%20quiero%20reclamar%20uno%20de%20los%2050%20cupos%20de%20Licencia%20Vitalicia%20GRATIS" target="_blank" rel="noopener noreferrer" class="btn btn-emerald" style="width: 100%;">💬 2. Reclamar Cupo Gratis por WhatsApp</a>
+                        <a href="https://wa.me/593993570045?text=Hola%20equipo%20de%20Zenit,%20ya%20instal%C3%A9%20Zenit%20Florer%C3%ADa%20y%20quiero%20reclamar%20uno%20de%20los%2037%20cupos%20de%20Licencia%20Vitalicia%20GRATIS" target="_blank" rel="noopener noreferrer" class="btn btn-emerald" style="width: 100%;">💬 2. Reclamar Cupo Gratis por WhatsApp</a>
                     </div>
                 </div>
             </div>
@@ -1250,7 +1380,7 @@
             <div class="faq-grid">
                 <div class="faq-item">
                     <h3>¿De verdad es un solo pago y no cobran mensualidad?</h3>
-                    <p>Sí. A diferencia de otros sistemas que te cobran todos los meses de por vida, Zenit Florería funciona con licencia vitalicia de un solo pago único — y para las primeras 50 florerías fundadoras es 100% gratis.</p>
+                    <p>Sí. A diferencia de otros sistemas que te cobran todos los meses de por vida, Zenit Florería funciona con licencia vitalicia de un solo pago único ($100 USD regular) — y para las primeras 50 florerías fundadoras (quedan 37 cupos) es 100% gratis.</p>
                 </div>
                 <div class="faq-item">
                     <h3>¿La prueba de 30 días tiene funciones bloqueadas?</h3>
@@ -1279,10 +1409,10 @@
         <section>
             <div class="cta-banner">
                 <h2>Pruébalo 30 días gratis con todo desbloqueado</h2>
-                <p>Descarga Zenit Florería desde Microsoft Store, úsalo sin límites en tu mostrador y asegura tu Licencia Vitalicia sin mensualidades (gratis para los primeros 50 fundadores).</p>
+                <p>Descarga Zenit Florería desde Microsoft Store, úsalo sin límites en tu mostrador y asegura tu Licencia Vitalicia sin mensualidades (valor regular $100 USD — <strong>Hoy $0</strong>, quedan 37 de 50 cupos).</p>
                 <div class="cta-actions">
                     <a href="https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES" target="_blank" rel="noopener noreferrer" class="btn btn-gold">⬇ Descargar en Microsoft Store</a>
-                    <a href="https://wa.me/593993570045?text=Hola%20equipo%20de%20Zenit,%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20uno%20de%20los%2050%20cupos%20de%20Zenit%20Florer%C3%ADa" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">💬 Hablar con Zenit por WhatsApp</a>
+                    <a href="https://wa.me/593993570045?text=Hola%20equipo%20de%20Zenit,%20vengo%20de%20la%20p%C3%A1gina%20web%20y%20quiero%20uno%20de%20los%2037%20cupos%20de%20Zenit%20Florer%C3%ADa" target="_blank" rel="noopener noreferrer" class="btn btn-emerald">💬 Hablar con Zenit por WhatsApp</a>
                 </div>
             </div>
         </section>
