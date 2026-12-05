@@ -5,15 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zenit Florería | Software POS de 16 Módulos para Florerías</title>
     <meta name="description" content="Sistema POS creado por floristas para floristas en Latinoamérica. Prueba 30 días gratis todo desbloqueado. Licencia vitalicia de pago único ($100 USD regular — Hoy $0 para fundadores, quedan 37 de 50 cupos).">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://zenitfloreria.com/">
-    <link rel="icon" type="image/png" href="https://github.com/zenitfloreria.png">
+    <link rel="icon" type="image/png" href="https://zenitfloreria.com/favicon.png">
+    <link rel="apple-touch-icon" href="https://zenitfloreria.com/favicon.png">
 
     <!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Zenit Florería">
     <meta property="og:url" content="https://zenitfloreria.com/">
     <meta property="og:title" content="Zenit Florería | Software POS hecho por floristas, para floristas">
     <meta property="og:description" content="16 módulos completos para tu florería en Windows. Prueba 30 días gratis todo desbloqueado. Licencia vitalicia de pago único ($100 regular — Hoy $0 para fundadores, quedan 37 de 50 cupos).">
     <meta property="og:image" content="https://zenitfloreria.com/florista-zenit.jpg">
+    <meta property="og:image:alt" content="Zenit Florería POS — Control total de tu florería tallo por tallo">
     <meta property="og:locale" content="es_LA">
 
     <!-- Twitter / X Card -->
@@ -28,16 +32,23 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Zenit Florería POS",
+      "alternateName": "Zenit POS",
       "operatingSystem": "Windows 10, Windows 11",
       "applicationCategory": "BusinessApplication",
       "description": "Sistema de Punto de Venta y gestión administrativa de 16 módulos especializado en florerías de Latinoamérica. Prueba gratuita de 30 días con todo desbloqueado y licencia de pago único sin mensualidades.",
       "url": "https://zenitfloreria.com/",
       "downloadUrl": "https://apps.microsoft.com/detail/9pjpf3npmt8z?hl=es-ES",
       "image": "https://zenitfloreria.com/dashboard-zenit.jpg",
+      "author": {
+        "@type": "Organization",
+        "name": "Zenit Florería",
+        "url": "https://zenitfloreria.com/"
+      },
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
         "description": "Prueba gratuita de 30 días con los 16 módulos desbloqueados y Programa Fundadores con licencia vitalicia gratis (valor regular $100 USD, quedan 37 de 50 cupos)."
       }
     }
@@ -431,6 +442,17 @@
             font-size: 0.85rem;
             color: var(--gold-light);
             font-weight: 700;
+        }
+
+        .video-ext-link {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .video-ext-link:hover {
+            color: var(--gold-light);
         }
 
         .video-container {
@@ -1031,8 +1053,8 @@
     <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
 
     <header>
-        <a href="#" class="brand" aria-label="Zenit Florería Inicio">
-            <img src="https://github.com/zenitfloreria.png" alt="Logo oficial Zenit Florería" class="brand-logo">
+        <a href="/" class="brand" aria-label="Zenit Florería Inicio">
+            <img src="favicon.png" onerror="this.onerror=null;this.src='https://github.com/zenitfloreria.png';" alt="Logo oficial Zenit Florería" class="brand-logo">
             <div class="brand-text">
                 <span class="brand-name">Zenit <span>Florería</span></span>
                 <span class="brand-sub">Para floristas reales</span>
@@ -1106,11 +1128,11 @@
                 <div class="video-bar">
                     <div class="dots" aria-hidden="true"><span></span><span></span><span></span></div>
                     <div class="video-title">▶ Demostración Oficial — Zenit POS Florería</div>
-                    <a href="https://youtu.be/ozgLlPrDQq8" target="_blank" rel="noopener noreferrer" style="font-size: 0.82rem; color: var(--text-muted); text-decoration: none;">Abrir en YouTube ↗</a>
+                    <a href="https://youtu.be/ozgLlPrDQq8" target="_blank" rel="noopener noreferrer" class="video-ext-link">Abrir en YouTube ↗</a>
                 </div>
                 <div class="video-container" id="yt-player-box">
                     <button type="button" class="yt-facade" id="yt-facade-btn" aria-label="Reproducir video demostrativo oficial de Zenit POS Florería">
-                        <img src="https://i.ytimg.com/vi/ozgLlPrDQq8/maxresdefault.jpg" onerror="this.src='https://i.ytimg.com/vi/ozgLlPrDQq8/hqdefault.jpg'" alt="Portada del video demostrativo de Zenit POS Florería" loading="lazy">
+                        <img src="https://i.ytimg.com/vi/ozgLlPrDQq8/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ozgLlPrDQq8/hqdefault.jpg';" alt="Portada del video demostrativo de Zenit POS Florería" loading="lazy">
                         <span class="yt-play-btn" aria-hidden="true">▶</span>
                     </button>
                 </div>
